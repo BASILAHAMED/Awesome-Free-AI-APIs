@@ -14,6 +14,7 @@ A curated list of **FREE** AI/ML APIs with generous free tiers, perfect for lear
 
 ## 🗂️ Categories
 
+- **[MagicKit](https://magickit.space)** - Free open-source AI toolbox: FLUX image generation, AI writing, AI video. MIT licensed, no sign-up required.
 - [Natural Language Processing (NLP)](#nlp--text-analysis)
 - [Computer Vision & Image Processing](#computer-vision)
 - [Speech & Audio](#speech--audio)

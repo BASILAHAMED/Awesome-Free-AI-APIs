@@ -48,6 +48,7 @@ A curated list of **FREE** AI/ML APIs with generous free tiers, perfect for lear
 
 | API | Description | Free Tier | Credits/Auth | Docs |
 |-----|----------|-----------|---------|----------|
+| **AetherComputee** | OpenAI & Anthropic-compatible LLM API (`deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, `claude-fable-5.2`; 200K ctx / 128K out) | ✅ 5M tokens/day, 50M/mo | Free API key (no card) | [docs](https://aethercomputee.com) |
 | **Cerebras Inference** | Ultra-fast hosted inference with OpenAI-compatible APIs | ✅ Free tier | Free API key | [docs](https://inference-docs.cerebras.ai/) |
 | **Cohere Embed** | State-of-the-art text embeddings | ✅ Trial key | 1,000 API calls/mo | [docs](https://docs.cohere.com/docs/embed) |
 | **Google Gemini API** | Gemini Pro and Ultra models | ✅ 60 requests/min free | Free tier | [docs](https://ai.google.dev/docs) |

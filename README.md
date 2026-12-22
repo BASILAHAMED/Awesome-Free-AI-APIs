@@ -328,6 +328,7 @@ A curated list of **FREE** AI/ML APIs with generous free tiers, perfect for lear
 | Hive Moderation | Image/video moderation | ✅ 1K reqs/mo | Free | [docs](https://docs.hive.ai) |
 | Azure Content Moderator | Text, image, video moderation | ✅ 1K transactions/mo | $200 trial | [docs](https://azure.microsoft.com/content-moderator) |
 | **Search & RAG** | | | | |
+| Health Vietnam | Evidence-based medical search, 2-level knowledge graph, 60 clinical calculators, 52 health quizzes & Remote MCP (12 read-only tools, Zero-PHI) | ✅ Free | No auth / fair-use (`User-Agent` required) | [docs](https://github.com/healthvietnam/healthvietnam.com) |
 | Pinecone | Vector search | ✅ 1M vectors free | Free | [docs](https://docs.pinecone.io) |
 | Weaviate | Vector search + modules | ✅ Free (self-hosted) | Free | [docs](https://weaviate.io/developers) |
 | Typesense | Search engine | ✅ 10K docs free | Free | [docs](https://typesense.org/docs) |

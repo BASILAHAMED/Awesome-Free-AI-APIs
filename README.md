@@ -48,6 +48,7 @@ A curated list of **FREE** AI/ML APIs with generous free tiers, perfect for lear
 
 | API | Description | Free Tier | Credits/Auth | Docs |
 |-----|----------|-----------|---------|----------|
+| **BuildItOmi (Arka API)** | Arka 1.3 Max, OpenAI-compatible chat API that reads text, images and audio, 262K context | ✅ 10M tokens, once per account | No card required | [docs](https://arka.builditomi.com/docs) |
 | **Cerebras Inference** | Ultra-fast hosted inference with OpenAI-compatible APIs | ✅ Free tier | Free API key | [docs](https://inference-docs.cerebras.ai/) |
 | **Cohere Embed** | State-of-the-art text embeddings | ✅ Trial key | 1,000 API calls/mo | [docs](https://docs.cohere.com/docs/embed) |
 | **Google Gemini API** | Gemini Pro and Ultra models | ✅ 60 requests/min free | Free tier | [docs](https://ai.google.dev/docs) |
